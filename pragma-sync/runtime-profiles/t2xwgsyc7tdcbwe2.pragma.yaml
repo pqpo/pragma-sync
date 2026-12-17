@@ -1,4 +1,4 @@
-apiVersion: pragma/v5
+apiVersion: pragma/v7
 kind: RuntimeProfile
 metadata:
   id: t2xwgsyc7tdcbwe2

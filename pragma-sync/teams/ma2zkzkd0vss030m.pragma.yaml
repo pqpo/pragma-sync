@@ -1,4 +1,4 @@
-apiVersion: pragma/v5
+apiVersion: pragma/v7
 kind: ExpertTeam
 metadata:
   id: ma2zkzkd0vss030m

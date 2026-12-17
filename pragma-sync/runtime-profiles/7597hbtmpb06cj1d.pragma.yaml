@@ -1,4 +1,4 @@
-apiVersion: pragma/v5
+apiVersion: pragma/v7
 kind: RuntimeProfile
 metadata:
   id: 7597hbtmpb06cj1d
@@ -9,6 +9,7 @@ metadata:
 spec:
   adapter: pragma.runtime.profile@v1
   config:
-    runtimeId: antigravity
-    providerId: antigravity
-    model: gemini-3.8-flash-high
+    runtimeId: codex
+    providerId: openai
+    model: gpt-6-luna
+    permissionModeId: full-access

@@ -1,4 +1,4 @@
-apiVersion: pragma/v5
+apiVersion: pragma/v7
 kind: RuntimeProfile
 metadata:
   id: x2bx308fdfjdqyt7
@@ -11,5 +11,5 @@ spec:
   config:
     runtimeId: codex
     providerId: openai
-    model: gpt-5.6-terra
-    thinkingLevel: high
+    model: gpt-6-luna
+    permissionModeId: full-access

@@ -1,4 +1,4 @@
-apiVersion: pragma/v5
+apiVersion: pragma/v7
 kind: ContextStore
 metadata:
   id: srd5c5cfsn5fdpk6

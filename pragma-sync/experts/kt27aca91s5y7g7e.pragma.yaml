@@ -1,4 +1,4 @@
-apiVersion: pragma/v5
+apiVersion: pragma/v7
 kind: Expert
 metadata:
   id: kt27aca91s5y7g7e
